@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>globus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <div class="header all">
+    <div class="logo">
+      <img src="./img/logo.png" class="logo-img" />
+      <input type="text" placeholder=" Найти товар... " class="logo-input" />
+    </div>
+    <div class="catalog">
+      <button class="catalog-btn" id="catalogToggle">☰ Каталог</button>
+      <ul id="catalogMenu" class="hidden">
+        <li data-cat="all">Все</li>
+        <li data-cat="fruits">Фрукты</li>
+        <li data-cat="drinks">Напитки</li>
+        <li data-cat="chips">Чипсы</li>
+        <li data-cat="eggs">Яйцо</li>
+      </ul>
+
+      <!-- Избранное -->
+      <div class="menu-item" id="favoritesTop">
+        <img src="./img/heart.png" alt="избранное" class="heart" />
+        <br />
+        <span>Избранное</span>
+      </div>
+
+      <!-- Корзина -->
+      <div class="menu-item">
+        <img src="./img/delivery.png" alt="корзина" class="cart" id="cartBtn" />
+        <br />
+        <span>Корзина</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ТОВАРЫ -->
+  <div class="product all">
+    <div class="pro">
+      
+    </div>
+  </div>
+
+  <!-- МОДАЛКА КОРЗИНЫ -->
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+      <span class="close-cart" id="closeCart">&times;</span>
+      <h2>Ваша корзина</h2>
+      <ul id="cartItems"></ul>
+      <p id="cartTotal">Итого: 0 сом</p>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ИЗБРАННОГО -->
+  <div class="fav-modal" id="favModal">
+    <div class="fav-content">
+      <span class="close-fav" id="closeFav">&times;</span>
+      <h2>Избранное</h2>
+      <ul id="favItems"></ul>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer all">
+    <h1>
+      Мы рады представить вам наше удобное приложение, <br />
+      которое сделает ваш шопинг еще более приятным. <br />
+      Все, что вам нужно, теперь под рукой!
+    </h1>
+    <div class="footer-bottom">
+      <div class="footer1">
+        <img src="./img/logo.png" class="footer-img" />
+      </div>
+      <div class="footer2">
+        <p>+996 (501) 910660</p>
+      </div>
+      <div class="footer3">
+        <a href=""><img src="./img/in.avif" alt="" /></a>
+        <a href=""><img src="./img/face.png" alt="" /></a>
+        <a href=""><img src="./img/whats.jpg" alt="" /></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- СКРИПТЫ -->
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
